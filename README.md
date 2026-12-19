@@ -318,9 +318,10 @@
 * [Silent Mobius](https://www.imdb.com/title/tt0250921/)
 * [Silent Mobius 2](https://www.imdb.com/title/tt0160869/)
 * [Sin: The Movie](https://www.imdb.com/title/tt0253709/)
-* [Summer Wars](https://www.imdb.com/title/tt1474276/)
 * [Space Cobra](https://www.imdb.com/title/tt0235138/)
 * [Space The Animation](https://www.imdb.com/title/tt2454264/)
+* [Sturgill Simpson Presents: Sound & Fury](https://www.imdb.com/title/tt10682000/): anime visual album — the film is one long music video for Sturgill Simpson's album Sound & Fury, streaming on Netflix.
+* [Summer Wars](https://www.imdb.com/title/tt1474276/)
 * [Sword Art Online The Movie: Ordinal Scale](https://www.imdb.com/title/tt5544384/)
 * [Techno Police 21C](https://www.imdb.com/title/tt0084774/)
 * [Terminator Zero](https://myanimelist.net/anime/59390)
