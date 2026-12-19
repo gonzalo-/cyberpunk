@@ -553,6 +553,7 @@
 * [Simon Stålenhag](https://www.simonstalenhag.se/index.html)
 * [Fine Art America](https://fineartamerica.com/art/cyberpunk)
 * [DeviantArt](https://www.deviantart.com/tag/cyberpunk)
+* [Davey Perkins](https://www.daveyperkins.com/): Freelance illustrator with a retro-futuristic, 90s-anime cyberpunk aesthetic; art prints, wallpapers and brushes.
 * [Kontrolaltdelt](https://www.instagram.com/kontrolaltdelt/)
 * [Bouss Bouss/](https://www.instagram.com/bouss_bouss/)
 * [Michera Machine/](https://www.instagram.com/michera.machine/)
