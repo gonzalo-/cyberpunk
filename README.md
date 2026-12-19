@@ -322,8 +322,6 @@
 * [Space The Animation](https://www.imdb.com/title/tt2454264/)
 * [Sturgill Simpson Presents: Sound & Fury](https://www.imdb.com/title/tt10682000/): anime visual album — the film is one long music video for Sturgill Simpson's album Sound & Fury, streaming on Netflix.
 * [Summer Wars](https://www.imdb.com/title/tt1474276/)
-* [Space Cobra](https://www.imdb.com/title/tt0235138/)
-* [Space The Animation](https://www.imdb.com/title/tt2454264/)
 * [Sword Art Online The Movie: Ordinal Scale](https://www.imdb.com/title/tt5544384/)
 * [Techno Police 21C](https://www.imdb.com/title/tt0084774/)
 * [Terminator Zero](https://myanimelist.net/anime/59390)
